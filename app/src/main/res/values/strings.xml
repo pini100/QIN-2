@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Accessibility Manager</string>
+    <string name="accessibility_title">Accessibility</string>
+    <string name="services_category">Services</string>
+    <string name="empty">No accessibility services found</string>
+    <string name="enable_title">Use %1$s?</string>
+    <string name="enable_message">%1$s will be able to observe your actions, retrieve window content and receive notifications.</string>
+    <string name="no_permission">Missing WRITE_SECURE_SETTINGS. Install the app as a system app.</string>
+</resources>

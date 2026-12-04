@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מנהל נגישות</string>
+    <string name="accessibility_title">נגישות</string>
+    <string name="services_category">שירותים</string>
+    <string name="empty">לא נמצאו שירותי נגישות</string>
+    <string name="enable_title">להשתמש ב-%1$s?</string>
+    <string name="enable_message">%1$s יוכל לצפות בפעולות שלך, לאחזר תוכן של חלונות ולקבל התראות.</string>
+    <string name="no_permission">חסרה הרשאת WRITE_SECURE_SETTINGS. יש להתקין את האפליקציה כאפליקציית מערכת.</string>
+</resources>
